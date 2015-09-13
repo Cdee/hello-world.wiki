@@ -1,4 +1,3 @@
-Welcome to the hello-world wiki!
 <!doctype html>
 <html>
 <head>
@@ -7,125 +6,50 @@ Welcome to the hello-world wiki!
     <meta charset="utf-8" />
     <meta http-equiv="Content-type" content="text/html; charset=utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A jouney of a thousand miles begins with a
+single step." />
+
 
 
 </head>
 
 <body>
 <div>
-
-    <a name="top" />
-
-    <form>
-        <input type="text" placeholder="type here..." name="email" />
-        
-        <br /><br />
-        
-        <textarea>Khaled Maatouk</textarea>
-        
-        <br ><br />
-        
-        <select>
-             <option> Select an option </otion>
-             <option>1</option>
-             <option>2</option>
-             <option>3</option>
-        
-        </select>
-        
-        <br /><br />
-        
-        <input type="radio" name="colour"/>red
-        <input type="radio" name="colour"/>black
-        <input type="radio" name="colour" />blue
-        
-        <br /><br />
-        
-        <input type="checkbox" name="dog" value="1"/>dog
-        <input type="checkbox" />cat
-        <input type="checkbox" />fish
-        
-        <br /><br />
-        
-        <input type="submit" value="click me.." />
+    <h1> My first header </h1>
+    <h2> My second header </h2>
+    <h3> Another header </h3>
+    <h4> Another header </h4>
+    <h5> Another header </h5>
+    <h6> Another header </h6>
     
-    </form>
+    <p>My first line goes here.<br />Extra text! </p>
+    <hr />
     
-    <form>
-        <input type="text" placeholder="type here..." name="email" />
-        
-        <br /><br />
-        
-        <textarea>Khaled Maatouk</textarea>
-        
-        <br ><br />
-        
-        <select>
-             <option> Select an option </otion>
-             <option>1</option>
-             <option>2</option>
-             <option>3</option>
-        
-        </select>
-        
-        <br /><br />
-        
-        <input type="radio" name="colour"/>red
-        <input type="radio" name="colour"/>black
-        <input type="radio" name="colour" />blue
-        
-        <br /><br />
-        
-        <input type="checkbox" name="dog" value="1"/>dog
-        <input type="checkbox" />cat
-        <input type="checkbox" />fish
-        
-        <br /><br />
-        
-        <input type="submit" value="click me.." />
+    <p>A second line here.</p>
+    <p><strong>This is a bold piece of text.</strong>This word will be in
+    <em>italics</em>. I want this <u>word</u> to be underlined .<strike> This line is 
+    wrong</strike></p>
     
-    </form>
+    <h2> My favorite food</h2>
+   
+    <ul>
+        <li>Pizza</li>
+        <li>Pasta</li>
+        <li>Chocolate</li>
+     
+    </ul>
     
-    <form>
-        <input type="text" placeholder="type here..." name="email" />
-        
-        <br /><br />
-        
-        <textarea>Khaled Maatouk</textarea>
-        
-        <br ><br />
-        
-        <select>
-             <option> Select an option </otion>
-             <option>1</option>
-             <option>2</option>
-             <option>3</option>
-        
-        </select>
-        
-        <br /><br />
-        
-        <input type="radio" name="colour"/>red
-        <input type="radio" name="colour"/>black
-        <input type="radio" name="colour" />blue
-        
-        <br /><br />
-        
-        <input type="checkbox" name="dog" value="1"/>dog
-        <input type="checkbox" />cat
-        <input type="checkbox" />fish
-        
-        <br /><br />
-        
-        <input type="submit" value="click me.." />
+    <h2> My favorite times of day</h2>
     
-    </form>
+    <ol>
+        <li>Morning</li>
+        <li>Bed time</li>
+        <li>Dinner time</li>
+        <img src=" http://blog.twmg.com.au/wp-content/uploads/2013/10/web-development.jpg "
+        width="300" heigth="300"/>
     
-    <p><a href="http://www.google.com">Google</a></p>
-    <p><a href="helloworld.html">Hello world</a></p>
-    <p><a href="#top">Back to Top</a></p>
+    </ol>
 </div>    
 </body>
 </html>
-``
